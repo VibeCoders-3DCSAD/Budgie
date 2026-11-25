@@ -1,4 +1,4 @@
-import { detectRecurringPayments } from "@odin/spending-insights";
+import { detectRecurringPayments, iqrMultiplier } from "@odin/spending-insights";
 import { detectUnusualSpendings, unusualSpendingStartDate } from "../unusualSpending";
 
 const history = [100, 110, 120, 130, 140, 150].map((amount, index) => ({
@@ -9,6 +9,18 @@ const history = [100, 110, 120, 130, 140, 150].map((amount, index) => ({
   subcategoryLabel: "Groceries",
   accountName: "Cash",
 }));
+
+describe("iqrMultiplier", () => {
+  it("follows k = Φ⁻¹(1 − 0.25/n) / 1.35 − 0.5", () => {
+    expect(iqrMultiplier(6)).toBeCloseTo(0.7827, 4);
+    expect(iqrMultiplier(20)).toBeCloseTo(1.1603, 4);
+    expect(iqrMultiplier(100)).toBeCloseTo(1.5793, 4);
+  });
+
+  it("widens the fences as a subcategory gains history", () => {
+    expect(iqrMultiplier(50)).toBeGreaterThan(iqrMultiplier(10));
+  });
+});
 
 describe("detectUnusualSpendings", () => {
   it("flags an outlier against earlier expenses in the same subcategory", () => {
