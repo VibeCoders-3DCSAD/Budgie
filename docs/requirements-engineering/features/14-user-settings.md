@@ -133,6 +133,10 @@
   [User Onboarding](04-user-onboarding.md)
 - Start a replay at the Dashboard stage with fresh tour progress, without
   resetting financial data, questionnaire answers, or preferences
+- Provide Replay from a stage under the same Help and About section; it expands
+  to list the nine tour stages and starts the tour at the chosen stage with fresh
+  tour progress, without resetting financial data, questionnaire answers, or
+  preferences
 - Provide Resume tutorial under the same Help and About section when unfinished
   progress exists, continuing from the last unfinished step
 - Keep replaying or resuming the guided tour separate from completing the Savings

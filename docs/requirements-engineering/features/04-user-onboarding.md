@@ -38,7 +38,7 @@ Taps marked *Tap* wait for the user's own tap on the highlighted control.
 | 6. Financial Plan | *Tap* Budget → *Tap* Use this → *Tap* Continue to Plan → *Tap* Accept and save plan | Explain the planning amount, Past plans (without opening it), and why categories with recent spending, such as Food and Transport, start selected. Point out the arrow that shows a category's subcategories, without opening it. Show the plan summary and category budgets, then accept the practice plan and explain Safe to Spend and plan-versus-actual reports. |
 | 7. Financial Reports | *Tap* header chart icon on the Plan page → Financial Reports → *Tap* Back | Explain the reporting period, cash outflow by category, last month's forecast versus actual, accepted-plan budgets versus actual, spending outlooks and forecast availability, and unusual spending, then return to the Plan page. |
 | 8. Settings | *Tap* profile icon → Settings → *Tap* Categories → *Tap* Back → *Tap* Definition of Terms → *Tap* Back | Follow the page from top to bottom: account and preferences, categories, Definition of Terms, sync status (supported offline actions, locally queued changes, synchronization and retry), Terms & Conditions, export and account deletion (online only), and Lock and Log out (unsynced changes must sync first). Explain where settings live without requiring users to change them. |
-| 9. Replay and Finish | Settings → Help and About → Replay tutorial | Show the exact path for starting the tutorial again. Explain Resume tutorial for unfinished progress, then offer Finish and return to the user's own Dashboard. |
+| 9. Replay and Finish | Settings → Help and About → Replay tutorial | Show the exact path for starting the tutorial again. Explain Replay from a stage for starting at a chosen stage and Resume tutorial for unfinished progress, then offer Finish and return to the user's own Dashboard. |
 
 ### 4.3 Navigation and Highlight Behavior
 
@@ -96,10 +96,11 @@ Taps marked *Tap* wait for the user's own tap on the highlighted control.
   defines questionnaire inputs, drafts, and initial assessment results
 - Completing the tour does not mean financial setup or classification is complete
 - Accepting the practice Financial Plan does not create or accept a plan for the user
-- [User Settings](14-user-settings.md) provides Resume tutorial and Replay tutorial
-  under Help and About
-- Replay starts at the Dashboard stage with fresh tour progress and does not
-  reset financial data, questionnaire answers, or preferences
+- [User Settings](14-user-settings.md) provides Resume tutorial, Replay tutorial,
+  and Replay from a stage under Help and About
+- Replay tutorial starts at the Dashboard stage, and Replay from a stage starts at
+  the stage the user chooses; both use fresh tour progress and do not reset
+  financial data, questionnaire answers, or preferences
 
 ### 4.7 Tour States
 
@@ -111,7 +112,8 @@ Taps marked *Tap* wait for the user's own tap on the highlighted control.
 - Paused state: progress is saved for later continuation
 - Skipped state: the user chose not to start the tour
 - Resume state: unfinished progress is restored for continued guidance
-- Replay state: the tour starts again from Dashboard
+- Replay state: the tour starts again from Dashboard, or from the stage chosen
+  in Replay from a stage
 - Target-unavailable state: the target cannot be shown and recovery is available
 - Complete state: the user finished the tour and returned to their own data
 - Error state: practice data, guidance, or progress could not be loaded or saved
