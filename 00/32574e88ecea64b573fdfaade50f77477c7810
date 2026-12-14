@@ -1,0 +1,19 @@
+apps/app/app.config.ts
+  s_9f4ff24929bb6e::t_758a439bafc070 32,51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0032574e88ecea64b573fdfaade50f77477c7810",
+  "prompts": {},
+  "sessions": {
+    "s_9f4ff24929bb6e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b5c3df30-8232-43ea-b0f7-a46d570917b7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "CharlesArch <charlesarch@users.noreply.github.com>"
+    }
+  }
+}
