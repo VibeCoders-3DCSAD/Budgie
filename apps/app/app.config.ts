@@ -29,7 +29,7 @@ plugins.push(["expo-notifications", { color: "#013220", enableRemoteNotification
 const config = {
   name: "Budgie",
   slug: "app",
-  version: "1.1.0",
+  version: "1.1.1",
   scheme: "odin",
   orientation: "portrait",
   icon: "./assets/icon.png",
@@ -48,7 +48,7 @@ const config = {
   android: {
     allowBackup: false,
     package: "com.odin.finances",
-    versionCode: 3,
+    versionCode: 4,
     adaptiveIcon: {
       foregroundImage: "./assets/adaptive-icon.png",
       backgroundColor: "#ffffff",
